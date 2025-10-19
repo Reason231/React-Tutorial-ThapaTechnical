@@ -1,0 +1,6 @@
+.navstyle{
+    display: flex;
+    gap: 5;
+    flex-direction: column;
+}
+
